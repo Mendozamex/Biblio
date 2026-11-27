@@ -1,0 +1,19 @@
+#contenedorform {
+    max-width: 500px;
+    margin:0 auto;
+    margin-top: 2%;
+}
+#titulo {
+    text-align: center;
+    margin-top: 13%;
+
+}
+#email{
+    margin-top: 2%;
+}
+#contra{
+    margin-top: 5%;
+}
+#boton{
+    margin-top: 2%;
+}
